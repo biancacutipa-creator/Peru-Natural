@@ -1,0 +1,128 @@
+# Transcripción del "Listado oficial de las ANP" del SERNANP (act. 10-02-2025)
+# https://geo.sernanp.gob.pe/visorsernanp/reportes/listado_oficial_anp_20250210.pdf
+# + áreas establecidas después (fuentes en FUENTE_NUEVAS)
+# código | archivo gpkg (perugeopkg) | nombre oficial | norma | fecha | modificación | hectáreas
+NACIONALES = """
+PN01|pn_cutervo|Parque Nacional de Cutervo|Ley N° 13694|20.09.1961|Ley N° 28860 (03.08.2006)|8214.23
+PN02|pn_tingo_maría|Parque Nacional Tingo María|Ley N° 15574|14.05.1965||4777.00
+PN03|pn_manu|Parque Nacional del Manu|D.S. N° 644-1973-AG|29.05.1973|D.S. N° 045-2002-AG (11.07.2002)|1716295.22
+PN04|pn_huascarán|Parque Nacional Huascarán|D.S. N° 0622-1975-AG|01.07.1975||340000.00
+PN05|pn_cerros_de_amotape|Parque Nacional Cerros de Amotape|D.S. N° 0800-1975-AG|22.07.1975|D.S. N° 046-2006-AG; Ley N° 30359|152045.13
+PN06|pn_río_abiseo|Parque Nacional del Río Abiseo|D.S. N° 064-1983-AG|11.08.1983||274520.00
+PN07|pn_yanachaga_chemillén|Parque Nacional Yanachaga-Chemillén|D.S. N° 068-1986-AG|29.08.1986||122000.00
+PN08|pn_bahuaja_sonene|Parque Nacional Bahuaja-Sonene|D.S. N° 012-1996-AG|17.07.1996|D.S. N° 048-2000-AG (04.09.2000)|1091416.00
+PN09|pn_cordillera_azul|Parque Nacional Cordillera Azul|D.S. N° 031-2001-AG|21.05.2001||1353190.85
+PN10|pn_otishi|Parque Nacional Otishi|D.S. N° 003-2003-AG|14.01.2003|D.S. N° 021-2003-AG (30.05.2003)|305973.05
+PN11|pn_alto_purús|Parque Nacional Alto Purús|D.S. N° 040-2004-AG|18.11.2004||2510694.41
+PN12|pn_ichigkat_muja_cordillera_del_cóndor|Parque Nacional Ichigkat Muja - Cordillera del Cóndor|D.S. N° 023-2007-AG|09.08.2007||88477.00
+PN13|pn_güeppí_sekime|Parque Nacional Güeppí-Sekime|D.S. N° 006-2012-MINAM|25.10.2012||203628.51
+PN14|pn_sierra_del_divisor|Parque Nacional Sierra del Divisor|D.S. N° 014-2015-MINAM|09.11.2015||1354485.10
+PN15|pn_yaguas|Parque Nacional Yaguas|D.S. N° 001-2018-MINAM|10.01.2018||868927.84
+SN01|sn_huayllay|Santuario Nacional de Huayllay|D.S. N° 0750-1974-AG|07.08.1974||6815.00
+SN02|sn_calipuy|Santuario Nacional de Calipuy|D.S. N° 004-1981-AA|08.01.1981||4500.00
+SN03|sn_lagunas_de_mejía|Santuario Nacional Lagunas de Mejía|D.S. N° 015-1984-AG|24.02.1984||690.60
+SN04|sn_ampay|Santuario Nacional de Ampay|D.S. N° 042-1987-AG|23.07.1987||3635.50
+SN05|sn_los_manglares_de_tumbes|Santuario Nacional Los Manglares de Tumbes|D.S. N° 018-1988-AG|02.03.1988||2972.00
+SN06|sn_megantoni|Santuario Nacional Megantoni|D.S. N° 030-2004-AG|17.08.2004||215868.96
+SN07|sn_pampa_hermosa|Santuario Nacional Pampa Hermosa|D.S. N° 005-2009-MINAM|26.03.2009||11543.74
+SN08|sn_tabaconas_namballe|Santuario Nacional Tabaconas-Namballe|D.S. N° 051-1988-AG|20.05.1988|D.S. N° 017-2009-MINAM (03.09.2009)|32124.87
+SN09|sn_cordillera_de_colán|Santuario Nacional Cordillera de Colán|D.S. N° 021-2009-MINAM|09.12.2009||39215.80
+SH01|sh_chacamarca|Santuario Histórico de Chacamarca|D.S. N° 0750-1974-AG|07.08.1974||2500.00
+SH02|sh_pampa_de_ayacucho|Santuario Histórico de la Pampa de Ayacucho|D.S. N° 119-1980-AA|14.08.1980||300.00
+SH03|sh_machupicchu|Santuario Histórico de Machupicchu|D.S. N° 001-1981-AA|08.01.1981||32592.00
+SH04|sh_bosque_de_pomac|Santuario Histórico Bosque de Pómac|D.S. N° 034-2001-AG|01.06.2001||5887.38
+RN01|rn_pampa_galeras_barbara_dachille|Reserva Nacional Pampa Galeras Bárbara D'Achille|R.S. N° 157-A|18.05.1967|D.S. N° 017-93-PCM (06.04.1993)|6500.00
+RN02|rn_junín|Reserva Nacional de Junín|D.S. N° 0750-1974-AG|07.08.1974||53000.00
+RN03|rn_paracas|Reserva Nacional de Paracas|D.S. N° 1281-1975-AG|25.09.1975||335000.00
+RN04|rn_lachay|Reserva Nacional de Lachay|D.S. N° 310-1977-AG|21.06.1977||5070.00
+RN05|rn_titicaca|Reserva Nacional del Titicaca|D.S. N° 185-1978-AA|31.10.1978||36180.00
+RN06|rn_salinas_y_aguada_blanca|Reserva Nacional de Salinas y Aguada Blanca|D.S. N° 070-1979-AA|09.08.1979||366936.00
+RN07|rn_calipuy|Reserva Nacional de Calipuy|D.S. N° 004-1981-AA|08.01.1981||64000.00
+RN08|rn_pacaya_samiria|Reserva Nacional Pacaya-Samiria|D.S. N° 06-1972-PE|25.02.1972|D.S. N° 016-82-AG; D.S. N° 007-2007-AG|2080000.00
+RN09|rn_tambopata|Reserva Nacional Tambopata|D.S. N° 048-2000-AG|04.09.2000||274690.00
+RN10|rn_allpahuayo_mishana|Reserva Nacional Allpahuayo Mishana|D.S. N° 002-2004-AG|15.01.2004||58069.90
+RN11|rn_tumbes|Reserva Nacional de Tumbes|D.S. N° 046-2006-AG|07.07.2006||19266.72
+RN12|rn_matsés|Reserva Nacional Matsés|D.S. N° 014-2009-MINAM|26.08.2009||420635.34
+RN13|GUANERAS|Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras|D.S. N° 024-2009-MINAM|31.12.2009||140833.47
+RN14|rn_pucacuro|Reserva Nacional Pucacuro|D.S. N° 015-2010-MINAM|23.10.2010||637953.83
+RN15|rn_san_fernando|Reserva Nacional San Fernando|D.S. N° 017-2011-MINAM|09.07.2011||154716.37
+RN16|rn_dorsal_de_nasca|Reserva Nacional Dorsal de Nasca|D.S. N° 008-2021-MINAM|05.06.2021||6239205.75
+RN17|rn_illescas|Reserva Nacional Illescas|D.S. N° 038-2021-MINAM|24.12.2021||36550.70
+RN18|GRAU|Reserva Nacional Mar Tropical de Grau|D.S. N° 003-2024-MINAM|26.04.2024||115675.89
+RVS01|rvs_laquipampa|Refugio de Vida Silvestre Laquipampa|D.S. N° 045-2006-AG|07.07.2006||8328.64
+RVS02|rvs_los_pantanos_de_villa|Refugio de Vida Silvestre Los Pantanos de Villa|D.S. N° 055-2006-AG|31.08.2006||263.27
+RVS03|rvs_bosques_nublados_de_udima|Refugio de Vida Silvestre Bosques Nublados de Udima|D.S. N° 020-2011-MINAM|21.07.2011||12183.20
+RP01|rp_nor_yauyos_cochas|Reserva Paisajística Nor Yauyos-Cochas|D.S. N° 033-2001-AG|01.05.2001||221268.48
+RP02|rp_subcuenca_del_cotahuasi|Reserva Paisajística Subcuenca del Cotahuasi|D.S. N° 027-2005-AG|23.05.2005||490550.00
+RC01|rc_yanesha|Reserva Comunal Yánesha|R.S. N° 0193-1988-AG-DGFF|28.04.1988||34744.70
+RC02|rc_el_sira|Reserva Comunal El Sira|D.S. N° 037-2001-AG|22.06.2001||616413.41
+RC03|rc_amarakaeri|Reserva Comunal Amarakaeri|D.S. N° 031-2002-AG|09.05.2002||402335.62
+RC04|rc_ashaninka|Reserva Comunal Asháninka|D.S. N° 003-2003-AG|14.01.2003|D.S. N° 021-2003-AG (30.05.2003)|184468.38
+RC05|rc_machiguenga|Reserva Comunal Machiguenga|D.S. N° 003-2003-AG|14.01.2003|D.S. N° 021-2003-AG (30.05.2003)|218905.63
+RC06|rc_purús|Reserva Comunal Purús|D.S. N° 040-2004-AG|18.11.2004||202033.21
+RC07|rc_tuntanain|Reserva Comunal Tuntanain|D.S. N° 023-2007-AG|09.08.2007||94967.68
+RC08|rc_chayu_naín|Reserva Comunal Chayu Nain|D.S. N° 021-2009-MINAM|09.12.2009||23597.76
+RC09|rc_airo_pai|Reserva Comunal Airo Pai|D.S. N° 006-2012-MINAM|25.10.2012||247887.59
+RC10|rc_huimeki|Reserva Comunal Huimeki|D.S. N° 006-2012-MINAM|25.10.2012||141234.46
+BP01|bp_aledaño_a_la_bocatoma_del_canal_nuevo_imperial|Bosque de Protección Aledaño a la Bocatoma del Canal Nuevo Imperial|R.S. N° 0007-1980-AA/DGFF|19.05.1980||18.11
+BP02|bp_puquio_santa_rosa|Bosque de Protección Puquio Santa Rosa|R.S. N° 0434-1982-AG/DGFF|02.09.1982||72.50
+BP03|bp_pui_pui|Bosque de Protección Pui Pui|R.S. N° 0042-1985-AG/DGFF|31.01.1985||60000.00
+BP04|bp_san_matias_san_carlos|Bosque de Protección San Matías - San Carlos|R.S. N° 0101-1987-AG/DGFF|20.03.1987||145818.00
+BP05|bp_pagaibamba|Bosque de Protección Pagaibamba|R.S. N° 0222-1987-AG/DGFF|19.06.1987||2078.38
+BP06|bp_alto_mayo|Bosque de Protección Alto Mayo|R.S. N° 0293-1987-AG/DGFF|23.07.1987||182000.00
+BP07|zr_rio_nieva|Bosque de Protección Tijae - Río Nieva|D.S. N° 011-2026-MINAM|26.07.2026|Categoriza la ex Zona Reservada Río Nieva|30017.45
+CC01|cc_el_angolo|Coto de Caza El Angolo|R.S. N° 0264-1975-AG|01.07.1975||65000.00
+CC02|cc_sunchubamba|Coto de Caza Sunchubamba|R.M. N° 00462-1977-AG|22.04.1977||59735.00
+ZR01|zr_chancaybanos|Zona Reservada Chancaybaños|D.S. N° 001-1996-AG|14.02.1996||2628.00
+ZR03|zr_santiago_comaina|Zona Reservada Santiago-Comaina|D.S. N° 005-1999-AG|21.01.1999|D.S. N° 029-2000-AG; D.S. N° 023-2007-AG|398449.44
+ZR05|zr_cordillera_huayhuash|Zona Reservada Cordillera Huayhuash|R.M. N° 1173-2002-AG|20.12.2002||67589.76
+ZR07|zr_sierra_del_divisor|Zona Reservada Sierra del Divisor|R.M. N° 283-2006-AG|05.04.2006|D.S. N° 014-2015-MINAM (09.11.2015)|62234.62
+ZR13|zr_bosque_de_zarate|Zona Reservada Bosque de Zárate|R.M. N° 195-2010-MINAM|13.10.2010||545.75
+ZR15|zr_reserva_paisajistica_cerro_khapia|Zona Reservada Reserva Paisajística Cerro Khapia|D.S. N° 008-2011-MINAM|28.05.2011|R.P. N° 096-2011-SERNANP|18313.79
+ZR17|zr_ancon|Zona Reservada Ancón|R.M. N° 275-2011-MINAM|28.11.2011|R.M. N° 140-2013-MINAM|2193.01
+"""
+# clave de norma "número-año" | fecha | hectáreas  (ACR)
+ACR = """045-2005|22.12.2005|149870.00
+074-2006|19.12.2006|275.45
+006-2007|24.01.2007|687.71
+010-2009|15.05.2009|420080.25
+015-2009|27.08.2009|124313.18
+006-2010|15.06.2010|135737.52
+022-2010|23.12.2010|103814.39
+023-2010|23.12.2010|6272.39
+024-2010|23.12.2010|434129.54
+005-2011|18.03.2011|954635.48
+006-2011|18.03.2011|8794.50
+012-2011|22.06.2011|7272.27
+013-2011|22.06.2011|8457.76
+018-2011|21.07.2011|22406.52
+019-2011|21.07.2011|28811.86
+008-2014|06.08.2014|2407.72
+008-2015|16.06.2015|391039.82
+006-2017|24.08.2017|39485.11
+005-2018|17.06.2018|48944.51
+006-2018|17.06.2018|13929.12
+016-2018|15.12.2018|191405.53
+008-2019|01.10.2019|21868.88
+011-2019|07.12.2019|13475.74
+012-2019|12.12.2019|66514.17
+014-2019|01.01.2020|50559.21
+003-2021|25.03.2021|80190.78
+005-2021|06.05.2021|31537.23
+007-2021|13.05.2021|21794.71
+014-2021|24.07.2021|10453.45
+015-2021|24.07.2021|55319.97
+021-2021|24.07.2021|150010.82
+032-2021|06.11.2021|5024.18"""
+# ACR nuevas: id | nombre | norma | fecha | ha | [(departamento, provincia, distrito)]
+ACR_NUEVAS = [
+ ("cutervo_secos","Bosques Secos Interandinos de Cutervo","D.S. N° 008-2025-MINAM","17.05.2025",18410.94,[("CAJAMARCA","CUTERVO",d) for d in ("CHOROS","TORIBIO CASANOVA","SANTO TOMAS")]),
+ ("putumayo_algodon","Medio Putumayo Algodón","D.S. N° 010-2025-MINAM","06.06.2025",283594.76,[("LORETO","PUTUMAYO",None)]),
+ ("velo_novia","Velo de la Novia","D.S. N° 011-2025-MINAM","20.06.2025",14399.75,[("UCAYALI","PADRE ABAD",None)]),
+ ("chonta","San Pedro de Chonta","D.S. N° 016-2025-MINAM","12.08.2025",51888.92,[("HUANUCO","MARANON","CHOLON"),("HUANUCO","MARANON","HUACRACHUCO")]),
+ ("huamantanga","Bosques Montanos de Huamantanga y Chorro Blanco","D.S. N° 004-2026-MINAM","14.03.2026",14022.65,[("CAJAMARCA","JAEN",None)]),
+ ("maquia","Aguas Calientes Maquia","D.S. N° 007-2026-MINAM","11.06.2026",98161.84,[("LORETO","UCAYALI","VARGAS GUERRA"),("LORETO","UCAYALI","CONTAMANA"),("LORETO","REQUENA","MAQUIA")]),
+ ("chontabamba","Chontabamba Huancabamba","D.S. N° 008-2026-MINAM","11.06.2026",13734.05,[("PASCO","OXAPAMPA",d) for d in ("CHONTABAMBA","HUANCABAMBA","OXAPAMPA")]),
+]
+# ACP: norma(s) "número-año" | fecha | hectáreas
+ACP = """1324-2001,153-2011 19.12.2001 34412.00;0804-2004 16.09.2004 1310.90;908-2005 13.12.2005 12896.56;909-2005,202-2007 13.12.2005 21106.57;1458-2006 30.11.2006 1140.54;227-2007 09.03.2007 357.39;346-2007 24.04.2007 12172.91;621-2007 16.10.2007 1415.74;004-2009 16.01.2009 70.64;005-2009 16.01.2009 234.88;075-2010,082-2021 06.05.2010 14.29;118-2010 06.07.2010 6800.48;157-2010 06.09.2010 35.40;242-2010 01.12.2010 123.30;123-2011 07.06.2011 2282.12;133-2011 16.06.2011 985.99;140-2011 24.06.2011 11549.21;165-2011,018-2022 26.07.2011 19028.02;166-2011 26.07.2011 6338.42;266-2011 11.11.2011 100.00;299-2011 22.12.2011 271.62;300-2011 22.12.2011 135.60;301-2011 22.12.2011 18695.75;147-2012 11.06.2012 560.00;252-2012 20.09.2012 10920.84;268-2012,241-2022 28.09.2012 7.50;320-2012 21.11.2012 46000.00;346-2012 28.12.2012 21.07;020-2013 21.01.2013 22.32;040-2013 15.02.2013 23.50;073-2013 04.03.2013 59.00;117-2013 18.04.2013 2888.03;203-2013 11.07.2013 24.51;208-2013 16.07.2013 2776.96;385-2013 09.12.2013 6.87;386-2013 09.12.2013 5.12;396-2013 27.12.2013 0.62;010-2014 14.01.2014 100.00;105-2014 14.04.2014 9.59;146-2014 26.05.2014 40.00;183-2014 23.06.2014 1.91;234-2014 25.07.2014 12.14;301-2014 15.09.2014 12.50;365-2014 31.10.2014 329.26;071-2015 31.03.2015 908.00;089-2015,056-2021 17.04.2015 26216.10;096-2015 24.04.2015 12.80;134-2015 26.05.2015 449.26;153-2015 08.06.2015 102.65;154-2015 08.06.2015 363.68;214-2015 21.08.2015 1008.51;335-2015 01.12.2015 1144.00;358-2015 30.12.2015 22.35;359-2015 30.12.2015 19560.00;012-2016 22.01.2016 16.87;024-2016 09.02.2016 38.96;047-2016 02.03.2016 1738.23;084-2016 04.04.2016 9944.73;106-2016 27.04.2016 200.00;138-2016 04.06.2016 27107.45;157-2016 23.06.2016 14.31;158-2016 23.06.2016 22.69;177-2016 08.07.2016 20.79;179-2016 13.07.2016 244.93;185-2016 21.07.2016 12.98;192-2016 26.07.2016 4564.98;193-2016 26.07.2016 22.00;194-2016,048-2020 26.07.2016 5915.35;199-2016 26.07.2016 1000.00;202-2016 26.07.2016 200.00;204-2016 27.07.2016 243.50;205-2016 27.07.2016 44.74;206-2016 27.07.2016 3522.32;208-2016 27.07.2016 1924.68;310-2016 20.10.2016 1065.70;311-2016 20.10.2016 30.36;332-2016 02.11.2016 36.22;333-2016 02.11.2016 56.66;334-2016 02.11.2016 30.00;342-2016 08.11.2016 27.20;357-2016 22.11.2016 593.85;380-2016 09.12.2016 9.34;004-2017 05.01.2017 132.04;048-2017 15.02.2017 2412.45;049-2017 15.02.2017 1842.04;127-2017 12.05.2017 72.05;128-2017 12.05.2017 1737.50;239-2017 23.08.2017 3547.19;261-2017 15.09.2017 80.63;262-2017 15.09.2017 304.84;330-2017,00343-2024 02.11.2017 14.08;335-2017 07.11.2017 23.40;147-2018 18.04.2018 30.00;270-2018 24.07.2018 10.76;298-2018 24.08.2018 3740.28;367-2018 24.10.2018 41.95;431-2018 11.12.2018 68.73;432-2018 11.12.2018 17555.95;436-2018 16.12.2018 26.30;021-2019 07.02.2019 366.43;022-2019 12.02.2019 1957.75;026-2019 15.02.2019 2550.08;115-2019 29.04.2019 2603.57;113-2019 01.05.2019 156.42;124-2019 05.05.2019 61.73;342-2019 11.11.2019 1122.47;367-2019 02.12.2019 80.63;014-2020 16.01.2020 1289.13;015-2020 16.01.2020 861.01;018-2020 20.01.2020 23.36;032-2020 03.02.2020 67.43;037-2020 07.02.2020 210.40;059-2020 26.02.2020 70.28;172-2020 23.08.2020 1060.86;240-2020 23.11.2020 885.28;029-2021 18.02.2021 705.95;060-2021 31.03.2021 20.30;117-2021 09.07.2021 787.82;172-2021 22.09.2021 13.18;177-2021 25.09.2021 350.18;179-2021 30.09.2021 1100.02;194-2021 17.10.2021 191.14;243-2021 31.12.2021 2103.75;244-2021 31.12.2021 43.00;245-2021 31.12.2021 140.35;246-2021 31.12.2021 1797.91;247-2021 31.12.2021 184.81;026-2022 29.01.2022 65.56;131-2022 29.05.2022 20.88;141-2022 24.06.2022 1808.75;160-2022 13.08.2022 6.66;193-2022 29.09.2022 8049.87;214-2022 18.10.2022 12.52;065-2023 22.02.2023 4725.69;066-2023 22.02.2023 767.56;067-2023 22.02.2023 3060.36;274-2023 06.09.2023 72.20;321-2023 25.10.2023 412.49;189-2024 22.06.2024 9.83;00305-2024 27.09.2024 5.70;00034-2025 08.02.2025 169.08"""

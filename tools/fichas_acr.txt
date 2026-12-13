@@ -1,0 +1,40 @@
+# clave ~ descripción ~ ecosistemas ~ flora ~ fauna ~ atractivos ~ amenazas
+045-2005~Montañas que abastecen de agua a Tarapoto y conservan bosques sobre arenisca.~Selva alta~orquídeas; palmeras~gallito de las rocas; monos~cataratas; miradores~deforestación; ocupación
+074-2006~Humedal costero del Callao, parada de aves migratorias.~Lagunas y totorales~totora; grama salada~aves residentes y migratorias~miradores de aves~residuos; invasiones; contaminación
+006-2007~Laguna costera en Huaura con playa y avifauna.~Albúfera y gramadal~junco; totora~aves acuáticas~paseos y observación de aves~contaminación; turismo desordenado
+010-2009~Modelo de manejo comunal de fauna y pesca en Loreto.~Bosques inundables y de altura~aguaje; maderables~uacari rojo; sajino; majás~turismo comunitario en el Tahuayo~tala y pesca ilegales
+015-2009~Puna y humedales que regulan el agua de Tacna.~Puna seca, bofedales, lagunas~yareta; queñual; ichu~vicuña; suri; flamencos; taruca~lagunas de Vilacota y Suches; volcanes~minería; extracción de agua; pastoreo
+006-2010~Laguna de Imiría, sustento de comunidades Shipibo-Konibo.~Laguna y selva baja~aguaje; maderables~paiche; delfines; aves~turismo vivencial y pesca tradicional~pesca ilegal; tala; agroindustria
+022-2010~Entorno de bosques y nevados del complejo inca de Choquequirao.~Puna y bosque seco a nublado~orquídeas; queñual~oso andino; cóndor~ciudadela de Choquequirao; trekking~incendios; obras; ganadería
+023-2010~Rodales de puya Raimondi en Ayacucho.~Puna~puya Raimondi~picaflores; vizcacha~bosque de puyas~quemas; pastoreo
+024-2010~Cuencas gestionadas con pueblos indígenas al norte del Amazonas.~Selva baja~aguaje; maderables~primates; lobo de río~turismo de naturaleza~tala; minería
+005-2011~Protege fuentes de agua de Iquitos.~Varillales y bosques inundables~varillales; aguaje~primates; peces ornamentales~ríos de agua negra~minería ilegal; tala
+006-2011~Bosque seco y cerros en Tumbes.~Bosque seco~ceibo; hualtaco~venado; aves tumbesinas~senderos~tala; pastoreo
+012-2011~Bosque seco de algarrobo en Lambayeque.~Bosque seco~algarrobo; zapote~zorro; aves endémicas~observación de aves~tala; carbón
+013-2011~Bosque seco y montano en Lambayeque.~Bosque seco a montano~hualtaco; palo santo~pava aliblanca; oso andino~senderismo~tala; agricultura
+018-2011~Nevado Huaytapallana y lagunas que abastecen a Huancayo.~Glaciares, lagunas, puna~ichu; queñual~aves altoandinas; vizcacha~nevado y lagunas; ritos andinos~retroceso glaciar; residuos; turismo
+019-2011~Bosques secos y de montaña en Huancabamba.~Bosque seco~palo santo; hualtaco~oso andino; aves~naturaleza rural~deforestación; minería
+008-2014~Laguna-oasis en el desierto de Ica.~Oasis y dunas~huarango~aves~sandboard; paseos en tubulares; laguna~descenso del agua; urbanización; turismo intenso
+008-2015~Territorio de cogestión con comunidades Maijuna y Kichwa.~Selva baja de colinas y aguajales~aguaje; maderables~tapir; huangana; primates~turismo comunitario~carreteras; tala
+006-2017~Lagunas y cañones en Canas y Espinar.~Puna y cañones~ichu; queñual~aves altoandinas~Tres Cañones de Suykutambo; arqueología~minería; pastoreo
+005-2018~Bosques montanos de Rodríguez de Mendoza.~Bosque montano~orquídeas; helechos~oso andino; aves~cataratas~ganadería; tala
+006-2018~Bosque seco interandino del Marañón con endemismos.~Bosque seco~cactus; pati~periquito y aves endémicas~cañón del Marañón~agricultura; obras; quemas
+016-2018~Bosques altos y páramos de San Martín.~Bosque montano y jalca~orquídeas; romerillo~mono choro de cola amarilla; oso andino~paisajes de montaña~deforestación; cultivos ilícitos
+008-2019~Bosques de neblina y páramos de San Ignacio.~Bosque montano y páramo~romerillo; orquídeas~oso andino; tapir de montaña~lagunas y cataratas~minería; ganadería
+011-2019~Lomas que reverdecen en invierno dentro de Lima (Amancaes, Ancón, Carabayllo y Villa María).~Lomas costeras~amancay; tara; plantas de lomas~aves; reptiles; vizcacha~senderos de lomas~invasiones; canteras; residuos
+012-2019~Cadena del Ausangate, con glaciares, lagunas y pastoreo de alpacas.~Glaciares y puna~ichu; yareta~vicuña; vizcacha; aves~trekking; Siete Lagunas; montaña de colores del entorno~retroceso glaciar; minería; turismo
+014-2019~Bosque nublado que abastece a Huánuco.~Bosque montano~orquídeas; helechos arbóreos~aves endémicas; oso andino~observación de aves~tala; carretera; cultivos
+003-2021~Montañas de La Convención con bosques y fuentes de agua.~Puna y bosque montano~orquídeas; queñual~oso andino; aves~cataratas; restos arqueológicos~tala; quemas; agricultura
+005-2021~Páramos y bosques que dan agua a Jaén y San Ignacio.~Páramo y bosque montano~orquídeas; romerillo~tapir de montaña; oso andino~lagunas~minería; quemas
+007-2021~Bosque seco del Marañón en Cajamarca.~Bosque seco interandino~cactus; pati~aves y reptiles endémicos~cañón del Marañón~agricultura; obras; pastoreo
+014-2021~Bosques de Puerto Inca y Codo del Pozuzo.~Selva alta~maderables; palmeras~monos; aves~ríos y cataratas~deforestación; minería
+015-2021~Cuenca alta del Kosñipata, cogestionada con la nación Q'eros.~Puna y bosque nublado~orquídeas~oso andino; gallito de las rocas~ruta a Manu; cultura Q'eros~carretera; quemas
+021-2021~Bosques fronterizos gestionados con comunidades de Ucayali.~Selva baja~maderables; shiringa~primates; tapir~turismo comunitario~tala ilegal; cultivos ilícitos
+032-2021~Bosque nublado en Tayacaja, Huancavelica.~Bosque montano~orquídeas; helechos~aves; oso andino~cataratas y miradores~quemas; agricultura
+cutervo_secos~Bosque estacionalmente seco interandino del Marañón, con especies endémicas.~Bosque seco interandino~cactus; árboles de bosque seco~aves y reptiles endémicos~paisajes del Marañón~agricultura; pastoreo; quemas
+putumayo_algodon~Bosques y turberas que concentran una gran reserva de carbono de la Amazonía norte.~Bosques de colina, varillales, chamizales, turberas~especies de varillal y aguajal~lobo de río; manatí amazónico; jaguar; águila arpía~ríos Putumayo y Algodón~tala; minería ilegal
+velo_novia~Catarata y bosques de selva alta en Padre Abad, ya muy visitados.~Selva alta~helechos; orquídeas~aves y fauna de bosque~catarata Velo de la Novia~turismo desordenado; deforestación
+chonta~Conserva muestras de yungas, páramos y bosques secos del Marañón.~Yungas, páramo, bosque seco~orquídeas; cactus~oso andino; aves endémicas~paisajes de Marañón~agricultura; quemas
+huamantanga~Protege cabeceras del río Amojú, fuente de agua de Jaén.~Bosque montano~orquídeas; helechos~oso andino; aves~bosques de neblina~ganadería; tala
+maquia~Bosques húmedos e inundables con aguas termales y especies endémicas.~Bosques húmedos e inundables~aguaje; maderables~primates; aves; peces~aguas termales~tala; pesca ilegal
+chontabamba~Primera ACR de Pasco; bosques nublados que dan agua a Oxapampa y reducen riesgo de huaicos.~Yungas de altura (bosque de neblina)~árboles de bosque nublado~oso andino; puma; gallito de las rocas; Grallaria de Oxapampa~observación de aves; turismo de naturaleza; apicultura~cambio de vegetación; erosión; incendios

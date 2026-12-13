@@ -1,0 +1,4 @@
+streamlit>=1.46
+pydeck>=0.9
+pandas
+requests
